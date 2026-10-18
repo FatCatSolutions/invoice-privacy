@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 9 October 2026
+Last updated: 18 October 2026
 
 This policy explains what the Veli app ("the App", "we", "us") does with your information. FatCatSolutions ("the Developer") provides the App.
 
@@ -18,6 +18,7 @@ Everything you enter or create lives in the App's private storage on your device
 - Signatures captured on the device, either a client's on an estimate or your own on an invoice
 - App settings, such as your backup preferences
 - A random install ID generated on your device. It is used only locally (for example, to recognize a reinstall) and is never sent anywhere
+- A record of which usage statistics (section 3) the App has already sent, so each is sent only once. It holds no identifier and is never sent anywhere
 
 The App works offline. This data stays on your device unless you send it somewhere yourself (see section 2). Deleting the App removes it, unless you kept a backup or export.
 
@@ -42,11 +43,19 @@ Apple or Google may store your backup outside your country. Some countries requi
 
 Turning backup off stops future backups. The last backup stays in your iCloud or Google Drive until you delete it there. On Android you can also remove the App's access to your Google Drive in your Google account settings.
 
-## 3. Diagnostics
+## 3. Diagnostics and usage statistics
 
 The App uses Sentry to collect crash and error reports so we can fix bugs. A report may include your device model, operating-system version, App version, and technical details such as stack traces. We don't use reports to identify you.
 
-The App collects no analytics about how you use it. If that changes, we will update this policy first.
+The App also sends a few anonymous usage statistics to Aptabase, an analytics service hosted in the European Union. They tell us which countries people invoice from, so we can decide which countries to support better. Each one is sent at most once per install:
+
+- when you choose your invoicing country during setup
+- when the App warns that your country or region requires an invoicing system the App doesn't support, such as Italy's SdI
+- when you finish setup
+
+Each statistic contains only the country and region you chose, plus whether you said you're registered for a sales tax such as VAT or GST, or which kind of warning was shown. The App adds its version and build number, the operating-system name and version, and whether it's a test build. A statistic never contains your name, business details, address, email, phone number, tax IDs, payment details, document numbers, amounts, client details, or anything you type.
+
+The App stores no identifier for these statistics and sends none. Aptabase states that it collects no device identifiers and counts daily users with a hash of the connection's IP address and user agent, salted with a value that changes every day. Aptabase also works out an approximate location, such as the country, from the connection.
 
 ## 4. Subscriptions
 
@@ -65,6 +74,7 @@ You can deny or withdraw any of these permissions in your device settings. The r
 | Recipient | Purpose | Their policy |
 |---|---|---|
 | Sentry | Crash and error diagnostics | sentry.io/privacy |
+| Aptabase (Technov Solutions SRL, EU) | Anonymous usage statistics | aptabase.com/legal/privacy |
 | Apple / Google | Process subscription purchases | apple.com / google.com policies |
 | Apple (iCloud) / Google (Drive) | Store your backup, only if you turn backup on | apple.com / google.com policies |
 
@@ -75,6 +85,7 @@ We don't sell your personal data, and the App has no advertising or cross-app tr
 - On-device data stays until you delete it or uninstall the App. The App never deletes your documents on its own.
 - Backups stay in your iCloud or Google Drive until you delete them there.
 - Crash reports are kept under Sentry's data-retention policy.
+- Usage statistics are kept by Aptabase for up to 5 years.
 
 ## 8. Your rights
 
