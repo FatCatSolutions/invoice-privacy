@@ -55,7 +55,7 @@ The App also sends a few anonymous usage statistics to Aptabase, an analytics se
 
 Each statistic contains only the country and region you chose, plus whether you said you're registered for a sales tax such as VAT or GST, or which kind of warning was shown. The App adds its version and build number, the operating-system name and version, and whether it's a test build. A statistic never contains your name, business details, address, email, phone number, tax IDs, payment details, document numbers, amounts, client details, or anything you type.
 
-The App stores no identifier for these statistics and sends none. Aptabase states that it collects no device identifiers and counts daily users with a hash of the connection's IP address and user agent, salted with a value that changes every day. Aptabase also works out an approximate location, such as the country, from the connection.
+The App stores no identifier for these statistics. Each statistic carries a random session number that is kept only in memory, links the statistics sent within the same hour, and is discarded when the App closes or after an hour without use. Aptabase states that it collects no device identifiers and counts daily users with a hash of the connection's IP address and user agent, salted with a value that changes every day. Aptabase also works out an approximate location, such as the country, from the connection.
 
 ## 4. Subscriptions
 
