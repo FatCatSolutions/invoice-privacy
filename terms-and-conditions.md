@@ -22,7 +22,8 @@ The App uses third-party services, and each has its own terms:
 The App helps you create invoices, estimates, receipts, and credit notes. It applies country rules for the United States, the United Kingdom, Canada, Australia, and New Zealand. For every other country it has a generic mode, where you enter your own taxes and the App runs no country checks.
 
 - You are solely responsible for making sure your documents, tax rates, tax calculations, numbering, and record keeping meet the laws and tax-authority rules that apply to you and your customers.
-- The App may show warnings about legal or tax risks, for example a missing buyer detail, a duplicate or skipped invoice number, deleting an issued document, or a country or region with special invoicing requirements. The warnings are a convenience. They are not exhaustive, they never block you, and they are not tax, legal, or accounting advice. If you are unsure, ask a qualified professional.
+- In some countries, official invoices must be issued through a government or certified system. The App does not connect to these systems, and its PDF invoices may not be valid as official invoices there.
+- The App may show notes or warnings about legal or tax risks, for example a missing buyer detail, a duplicate or skipped invoice number, deleting an issued document, or a country or region with special invoicing requirements. These notes and warnings are a convenience. They are not exhaustive, they never block you, and they are not tax, legal, or accounting advice. If you are unsure, ask a qualified professional.
 - Tax authorities may require you to keep invoices and records for several years, and in some countries to keep them inside the country. The App never deletes your documents on its own, but you can delete them yourself. Keeping the records you are required to keep, including backups or exports, is up to you.
 - The App does not process payments between you and your customers. Payment details and payment links you add appear on your documents only, and any payment happens outside the App.
 
@@ -90,7 +91,7 @@ The laws of the Netherlands govern these terms, without regard to conflict-of-la
 
 We may update these terms from time to time, so check this page now and then. We will tell you about changes by posting the new terms here.
 
-These terms are effective as of 5 October 2026.
+These terms are effective as of 26 December 2026.
 
 ## Contact us
 
