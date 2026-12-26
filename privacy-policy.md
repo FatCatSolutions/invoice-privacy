@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 18 October 2026
+Last updated: 26 December 2026
 
 This policy explains what the Veli app ("the App", "we", "us") does with your information. FatCatSolutions ("the Developer") provides the App.
 
@@ -50,10 +50,10 @@ The App uses Sentry to collect crash and error reports so we can fix bugs. A rep
 The App also sends a few anonymous usage statistics to Aptabase, an analytics service hosted in the European Union. They tell us which countries people invoice from, so we can decide which countries to support better. Each one is sent at most once per install:
 
 - when you choose your invoicing country during setup
-- when the App warns that your country or region requires an invoicing system the App doesn't support, such as Italy's SdI
+- when the App shows a note about your country's or region's invoicing rules, such as Italy's SdI or French in Quebec
 - when you finish setup
 
-Each statistic contains only the country and region you chose, plus whether you said you're registered for a sales tax such as VAT or GST, or which kind of warning was shown. The App adds its version and build number, the operating-system name and version, and whether it's a test build. A statistic never contains your name, business details, address, email, phone number, tax IDs, payment details, document numbers, amounts, client details, or anything you type.
+Each statistic contains only the country and region you chose, plus whether you said you're registered for a sales tax such as VAT or GST, or which kind of note was shown. The App adds its version and build number, the operating-system name and version, and whether it's a test build. A statistic never contains your name, business details, address, email, phone number, tax IDs, payment details, document numbers, amounts, client details, or anything you type.
 
 The App stores no identifier for these statistics. Each statistic carries a random session number that is kept only in memory, links the statistics sent within the same hour, and is discarded when the App closes or after an hour without use. Aptabase states that it collects no device identifiers and counts daily users with a hash of the connection's IP address and user agent, salted with a value that changes every day. Aptabase also works out an approximate location, such as the country, from the connection.
 
